@@ -60,6 +60,12 @@ interface g0/0.30
 ![show vlan brief](images/vlan-brief.png)
 ![show interfaces trunk](images/show-trunk.png)
 
+### Router subinterfaces
+![show ip interface brief output](images/ip-interface-brief.png)
+
+### Routing table
+![show ip route output](images/ip-route.png)
+
 Pings from PC1 (VLAN 10):
 
 | Destination | Result |
